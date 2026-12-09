@@ -1,0 +1,5 @@
+# 依赖版本务必锁死：openai 与 httpx 版本不匹配会导致客户端无法初始化
+# （典型报错：TypeError: Client.__init__() got an unexpected keyword argument 'proxies'）
+openai==1.55.0
+httpx==0.27.2
+customtkinter==5.2.2
